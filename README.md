@@ -147,8 +147,8 @@ Each repo becomes a TF-IDF vector over its README, description and topics, which
 <!--live:repos:start-->
 | Repository | Commits · 12 mo | Share |
 | :-- | --: | :-- |
-| [AnalystAI](https://github.com/nikhilreddy00/AnalystAI) | 52 | `████████████████` 69% |
-| [rag-pdf-qa](https://github.com/nikhilreddy00/rag-pdf-qa) | 5 | `██░░░░░░░░░░░░░░` 7% |
+| [AnalystAI](https://github.com/nikhilreddy00/AnalystAI) | 56 | `████████████████` 71% |
+| [rag-pdf-qa](https://github.com/nikhilreddy00/rag-pdf-qa) | 5 | `█░░░░░░░░░░░░░░░` 6% |
 | [student-mental-health-ews](https://github.com/nikhilreddy00/student-mental-health-ews) | 3 | `█░░░░░░░░░░░░░░░` 4% |
 | [rag-multipdf-qa](https://github.com/nikhilreddy00/rag-multipdf-qa) | 3 | `█░░░░░░░░░░░░░░░` 4% |
 | [praxis](https://github.com/nikhilreddy00/praxis) | 3 | `█░░░░░░░░░░░░░░░` 4% |
@@ -199,4 +199,4 @@ Each repo becomes a TF-IDF vector over its README, description and topics, which
 
 ---
 
-<sub>The visuals on this page are rebuilt every hour by a GitHub Action from live GitHub data. Private repositories count toward totals only and are never named. Last update: <!--live:updated:start-->2026-12-13 13:30 EST<!--live:updated:end--></sub>
+<sub>The visuals on this page are rebuilt every hour by a GitHub Action from live GitHub data. Private repositories count toward totals only and are never named. Last update: <!--live:updated:start-->2026-12-14 03:18 EST<!--live:updated:end--></sub>
