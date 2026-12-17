@@ -147,13 +147,13 @@ Each repo becomes a TF-IDF vector over its README, description and topics, which
 <!--live:repos:start-->
 | Repository | Commits · 12 mo | Share |
 | :-- | --: | :-- |
-| [AnalystAI](https://github.com/nikhilreddy00/AnalystAI) | 63 | `████████████████` 73% |
+| [AnalystAI](https://github.com/nikhilreddy00/AnalystAI) | 64 | `████████████████` 74% |
 | [rag-pdf-qa](https://github.com/nikhilreddy00/rag-pdf-qa) | 5 | `█░░░░░░░░░░░░░░░` 6% |
 | [student-mental-health-ews](https://github.com/nikhilreddy00/student-mental-health-ews) | 3 | `█░░░░░░░░░░░░░░░` 3% |
 | [rag-multipdf-qa](https://github.com/nikhilreddy00/rag-multipdf-qa) | 3 | `█░░░░░░░░░░░░░░░` 3% |
 | [praxis](https://github.com/nikhilreddy00/praxis) | 3 | `█░░░░░░░░░░░░░░░` 3% |
-| [clinic-voice-agent](https://github.com/nikhilreddy00/clinic-voice-agent) | 2 | `█░░░░░░░░░░░░░░░` 2% |
-| [MNIST-NeuralNetwork](https://github.com/nikhilreddy00/MNIST-NeuralNetwork) | 2 | `█░░░░░░░░░░░░░░░` 2% |
+| [clinic-voice-agent](https://github.com/nikhilreddy00/clinic-voice-agent) | 2 | `░░░░░░░░░░░░░░░░` 2% |
+| [MNIST-NeuralNetwork](https://github.com/nikhilreddy00/MNIST-NeuralNetwork) | 2 | `░░░░░░░░░░░░░░░░` 2% |
 | [outbound-clinic-voice-agent](https://github.com/nikhilreddy00/outbound-clinic-voice-agent) | 1 | `░░░░░░░░░░░░░░░░` 1% |
 | [mirofish-meta-layoffs](https://github.com/nikhilreddy00/mirofish-meta-layoffs) | 1 | `░░░░░░░░░░░░░░░░` 1% |
 | [travel-wiki](https://github.com/nikhilreddy00/travel-wiki) | 1 | `░░░░░░░░░░░░░░░░` 1% |
@@ -199,4 +199,4 @@ Each repo becomes a TF-IDF vector over its README, description and topics, which
 
 ---
 
-<sub>The visuals on this page are rebuilt every hour by a GitHub Action from live GitHub data. Private repositories count toward totals only and are never named. Last update: <!--live:updated:start-->2026-12-16 20:56 EST<!--live:updated:end--></sub>
+<sub>The visuals on this page are rebuilt every hour by a GitHub Action from live GitHub data. Private repositories count toward totals only and are never named. Last update: <!--live:updated:start-->2026-12-17 10:24 EST<!--live:updated:end--></sub>
